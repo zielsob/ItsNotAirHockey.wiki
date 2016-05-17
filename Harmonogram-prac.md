@@ -4,6 +4,7 @@
 -01.04.16r. - Implementacja aktywności<br>
             - Implementacja actionbar<br> 
             - Implementacja zamykania aplikacji<br>
--08.04.16r. - Próba implementacji pomiaru dźwięku w czasie rzeczywistym<br>
--15.04.16r. - Implementacja tworzenia wykresów w czasie rzeczywistym<br>
+-08.04.16r. - Implementacja pomiaru dźwięku w czasie rzeczywistym<br>
+-15.04.16r. - Implementacja rysowania wykresów w czasie rzeczywistym<br>
+-Dalej - Drobne poprawki w kodzie, całkowita przemiana wizualna aplikacji
 </pre>
