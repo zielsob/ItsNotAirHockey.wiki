@@ -1,0 +1,4 @@
+-  v1.3 - implementacja FFT
+-  v1.2 - implementacja progressbar'a
+-  v1.1 - dodanie pomiaru dźwięku
+-  v1.0 - w trakcie
