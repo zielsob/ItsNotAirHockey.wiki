@@ -6,5 +6,5 @@
             - Implementacja zamykania aplikacji<br>
 -08.04.16r. - Implementacja pomiaru dźwięku w czasie rzeczywistym<br>
 -15.04.16r. - Implementacja rysowania wykresów w czasie rzeczywistym<br>
--Dalej      - Drobne poprawki w kodzie, całkowita przemiana wizualna aplikacji
+-Dalej      - Drobne poprawki w kodzie
 </pre>
